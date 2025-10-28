@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <title>Document</title>
+</head>
+<body>
+  <div class="searchbounries">
+    <div class="search-bar">
+        <div class="searching-text-area">
+            <input class="search-input" type="text" placeholder="Search...">
+            <button class='bxr bx-x' id="X-Button"></button>
+        </div>
+        <button class="search-button">Search</button>
+    </div>
+  </div>
+  <script>
+    const searchField = document.getElementsByClassName("search-input")[0];
+    const clearButton = document.getElementById("X-Button");
+    clearButton.addEventListener("click", function() { // Click event listener for clear button
+        searchField.value = "";
+        searchField.focus();// Optional: after clearing it coming back to the input field
+    });
+  </script>
+</body>
+</html>
